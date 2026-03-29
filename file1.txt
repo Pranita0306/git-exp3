@@ -1,1 +1,2 @@
 "Hello Git Experiment" 
+"Changes in merge branch" 
